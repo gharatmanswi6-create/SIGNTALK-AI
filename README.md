@@ -1,19 +1,124 @@
-# React + Vite
+# SignTalk AI – Real-Time Accessible Sign Language Translator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**An AI-powered web application designed to make communication easier between sign language users and hearing individuals.**
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+SignTalk AI is a real-time sign language translation web application that uses a webcam and machine learning to recognize hand gestures and convert them into readable text and speech.
 
-## React Compiler
+The project aims to support communication at public service locations such as hospitals, banks, and other customer service counters.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Problem Statement
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+People with hearing or speech impairments may face communication barriers when interacting with individuals who do not understand sign language.
 
-## Expanding the ESLint configuration
+SignTalk AI aims to reduce this communication gap through gesture recognition and speech technologies.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Objectives
+
+- Recognize hand gestures using a webcam.
+- Translate recognized gestures into text.
+- Convert recognized text into speech.
+- Support voice-to-text communication.
+- Provide a simple and accessible user interface.
+- Explore applications in hospitals and banking environments.
+
+## Key Features
+
+- **Real-Time Hand Detection:** Uses the webcam to detect hand landmarks.
+- **Gesture Recognition:** Identifies trained hand gestures using a machine learning model.
+- **Text-to-Speech:** Converts recognized gestures into spoken words.
+- **Speech-to-Text:** Converts spoken responses into text.
+- **Conversation History:** Displays communication history.
+- **Public-Service Counter Mode:** Designed around communication scenarios in hospitals and banks.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Web structure |
+| CSS3 | User interface styling |
+| MediaPipe | Hand landmark detection |
+| TensorFlow.js | Machine learning integration |
+| Web Speech API | Speech recognition and speech synthesis |
+| Vite | Development and build tool |
+| Git & GitHub | Version control |
+
+## How It Works
+
+1. The user opens the application.
+2. The webcam captures hand movements.
+3. MediaPipe detects hand landmarks.
+4. The gesture recognition model predicts the gesture.
+5. The application displays the recognized text.
+6. Text-to-speech can convert the result into audio.
+7. The other person can respond using speech-to-text.
+
+## Project Structure
+
+```text
+SIGNTALK-AI/
+├── dataset/
+├── public/
+├── src/
+├── training/
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
+
+## Installation and Execution
+
+**Prerequisites:**
+- Node.js
+- npm
+- A webcam-enabled computer
+- Git
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/gharatmanswi6-create/SIGNTALK-AI.git
+```
+
+**Step 2: Open the project folder**
+
+```bash
+cd SIGNTALK-AI
+```
+
+**Step 3: Install dependencies**
+
+```bash
+npm install
+```
+
+**Step 4: Start the development server**
+
+```bash
+npm run dev
+```
+
+**Step 5:** Open the local URL displayed in your terminal and allow webcam access.
+
+## Future Scope
+
+- Expand the gesture vocabulary.
+- Improve recognition accuracy in different lighting conditions.
+- Support additional sign languages.
+- Develop a mobile application.
+- Improve accessibility and public-service integration.
+
+## Project Information
+
+**Project Name:** SignTalk AI  
+**Project Type:** Artificial Intelligence / Web Development  
+**Application:** Real-Time Accessible Sign Language Translator  
+**GitHub Repository:** https://github.com/gharatmanswi6-create/SIGNTALK-AI
+
+---
+
+*SignTalk AI – Bridging the communication gap through technology.*
